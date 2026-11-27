@@ -116,7 +116,7 @@ Obtain the following repositories and resources:
 Once compilation completes, locate `llama-server.exe` in the configured build output directory.
 
 **Note:** The NCCL-enabled build is experimental. If you do not need NCCL, you can use a non-NCCL CUDA build instead, provided your selected builder supports it.
-
+**Note:** This repository also is patched to support quantized kv cache in tensor parallel split mode without crashing! (null pointer fixed)
 ### 3. Run Inference
 
 The following is an example Windows batch script for launching a model with `llama-server`. Adjust the executable path, model directory, model filenames, context length, and inference options to suit your system.
